@@ -1,5 +1,5 @@
 {
-  "run_date_utc": "2026-11-30",
+  "run_date_utc": "2026-12-07",
   "method": "HTTP availability only. This does not verify legal content, accuracy, opening, permissions or official recognition.",
   "checked_count": 40,
   "needs_review_count": 0,
@@ -32,7 +32,7 @@
     {
       "url": "https://events.inf-fni.org/",
       "status": "reachable",
-      "http_code": 200
+      "http_code": 202
     },
     {
       "url": "https://fenait.org/",
@@ -57,17 +57,17 @@
     {
       "url": "https://inf-fni.org/about-naturism/",
       "status": "reachable",
-      "http_code": 200
+      "http_code": 202
     },
     {
       "url": "https://inf-fni.org/federations/",
       "status": "reachable",
-      "http_code": 200
+      "http_code": 202
     },
     {
       "url": "https://inf-fni.org/fifty-years-of-the-definition-of-naturism/",
       "status": "reachable",
-      "http_code": 200
+      "http_code": 202
     },
     {
       "url": "https://naturismo.org/",

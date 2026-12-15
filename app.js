@@ -123,7 +123,7 @@ document.getElementById("v2-trip-copy").onclick=async()=>{const lines=["NATURIA 
 drawSaved();filter();
 }
 
-window.NATURIA_SECTIONS = {
+window.NATURIA_SECTIONS = Object.assign(window.NATURIA_SECTIONS || {}, {
   academy,
   magazine,
   article: id => article(id),
@@ -132,7 +132,7 @@ window.NATURIA_SECTIONS = {
   observatory,
   signs: signsPage,
   regions: id => regionExplorer((id||"IT").toUpperCase())
-};
+});
 window.NATURIA_HOME_INTRO = introCard;
 window.NATURIA_HOME_STORIES = () => '<div class="v2-mag-grid">' + articles.slice(0,3).map((a,i)=>
   '<a class="v2-article-preview v2-art-'+i+'" href="#/article/'+E(a.id)+'">'+

@@ -65,5 +65,17 @@
   <script defer src="field-guide.js?v=20261215-first-visit-r2"></script>
   <script defer src="place-photos.js?v=20261113-photo-audit"></script>
   <script defer src="app.js?v=20261215-fieldguide"></script>
+  <script>
+    (() => {
+      const skip = document.querySelector('.skip-link');
+      const main = document.getElementById('content');
+      if (!skip || !main) return;
+      skip.addEventListener('click', event => {
+        event.preventDefault();
+        main.focus({preventScroll:true});
+        main.scrollIntoView({block:'start'});
+      });
+    })();
+  </script>
 </body>
 </html>
